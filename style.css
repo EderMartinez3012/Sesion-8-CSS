@@ -1,0 +1,11 @@
+.colorTitulo{
+    color: blue;
+}
+
+.tamañoTexto{
+    font-size: 32px;
+}
+
+.bordeImagen{
+    border: 24px solid blue;
+}
